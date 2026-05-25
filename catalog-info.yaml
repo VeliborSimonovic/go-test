@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: go-test
+  description: Test
+  annotations:
+    github.com/project-slug: veliborsimonovic/go-test
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
